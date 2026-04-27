@@ -3,7 +3,7 @@ name: android-jetpack-compose
 description: "Modern Android development with Jetpack Compose. Covers composables, state management, navigation, Material 3 design. Use when: Android app, Compose, modern UI."
 source_group: skills
 imported_from: android-jetpack-compose.md
-source: claude-skills-360
+source: 404-skills
 ---
 
 # Android Jetpack Compose Guide
