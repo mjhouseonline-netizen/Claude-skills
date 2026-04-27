@@ -4,7 +4,7 @@ description: Master BullMQ, Celery, Sidekiq patterns, retry strategies, and job 
 source_group: skills
 imported_from: background-job-processing.md
 title: Background Job Processing & Scheduling
-author: Claude Skills 360
+author: 404 Skills
 date: 2026-03-17
 category: Backend
 tags: [Jobs, Queues, Scheduling, Background Processing, BullMQ]

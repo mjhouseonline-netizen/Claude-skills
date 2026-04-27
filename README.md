@@ -1,4 +1,4 @@
-# Claude Skills 360 GitHub Ready
+# Claude Skills 404 GitHub Ready
 
 This repository-ready folder is a cleaned export of the original `starter-bundle`.
 
